@@ -357,342 +357,6 @@ proxy-providers:
       url: https://cp.cloudflare.com/generate_204
       expected-status: 204
 
-rule-providers:
-  amauryDIRECT:
-    behavior: domain
-    interval: 86400
-    path: ./providers/amaury/DIRECT.yaml
-    type: http
-    url: https://raw.githubusercontent.com/amaury-repo/rules/refs/heads/main/amauryDIRECT.yaml
-  amauryPROXY:
-    behavior: domain
-    interval: 86400
-    path: ./providers/amaury/PROXY.yaml
-    type: http
-    url: https://raw.githubusercontent.com/amaury-repo/rules/refs/heads/main/amauryPROXY.yaml
-  geosite-private:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.mrs
-    path: ./providers/geosite/private.mrs
-    interval: 86400
-  geosite-category-ads-all:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.mrs
-    path: ./providers/geosite/category-ads-all.mrs
-    interval: 86400
-  geosite-microsoft@cn:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft@cn.mrs
-    path: ./providers/geosite/microsoft@cn.mrs
-    interval: 86400
-  geosite-win-update:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/win-update.mrs
-    path: ./providers/geosite/win-update.mrs
-    interval: 86400
-  geosite-bing@cn:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bing@cn.mrs
-    path: ./providers/geosite/bing@cn.mrs
-    interval: 86400
-  geosite-msn@cn:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/msn@cn.mrs
-    path: ./providers/geosite/msn@cn.mrs
-    interval: 86400
-  geosite-azure@cn:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/azure@cn.mrs
-    path: ./providers/geosite/azure@cn.mrs
-    interval: 86400
-  geosite-aws@cn:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/aws@cn.mrs
-    path: ./providers/geosite/aws@cn.mrs
-    interval: 86400
-  geosite-apple@cn:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple@cn.mrs
-    path: ./providers/geosite/apple@cn.mrs
-    interval: 86400
-  geosite-apple-update:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-update.mrs
-    path: ./providers/geosite/apple-update.mrs
-    interval: 86400
-  geosite-itunes@cn:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/itunes@cn.mrs
-    path: ./providers/geosite/itunes@cn.mrs
-    interval: 86400
-  geosite-icloud@cn:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/icloud@cn.mrs
-    path: ./providers/geosite/icloud@cn.mrs
-    interval: 86400
-  geosite-apple-music@cn:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-music@cn.mrs
-    path: ./providers/geosite/apple-music@cn.mrs
-    interval: 86400
-  geosite-apple-podcasts@cn:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-podcasts@cn.mrs
-    path: ./providers/geosite/apple-podcasts@cn.mrs
-    interval: 86400
-  geosite-akamai@cn:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/akamai@cn.mrs
-    path: ./providers/geosite/akamai@cn.mrs
-    interval: 86400
-  geosite-steam@cn:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam@cn.mrs
-    path: ./providers/geosite/steam@cn.mrs
-    interval: 86400
-  geosite-tesla@cn:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tesla@cn.mrs
-    path: ./providers/geosite/tesla@cn.mrs
-    interval: 86400
-  geosite-category-games@cn:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games@cn.mrs
-    path: ./providers/geosite/category-games@cn.mrs
-    interval: 86400
-  geosite-category-cdn-cn@cn:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-cdn-cn@cn.mrs
-    path: ./providers/geosite/category-cdn-cn@cn.mrs
-    interval: 86400
-  geosite-geolocation-cn@cn:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-cn@cn.mrs
-    path: ./providers/geosite/geolocation-cn@cn.mrs
-    interval: 86400
-  geosite-category-ntp:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ntp.mrs
-    path: ./providers/geosite/category-ntp.mrs
-    interval: 86400
-  geosite-cn:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs
-    path: ./providers/geosite/cn.mrs
-    interval: 86400
-  geosite-cloudflare:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cloudflare.mrs
-    path: ./providers/geosite/cloudflare.mrs
-    interval: 86400
-  geosite-disney:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.mrs
-    path: ./providers/geosite/disney.mrs
-    interval: 86400
-  geosite-facebook:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/facebook.mrs
-    path: ./providers/geosite/facebook.mrs
-    interval: 86400
-  geosite-github:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs
-    path: ./providers/geosite/github.mrs
-    interval: 86400
-  geosite-google:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.mrs
-    path: ./providers/geosite/google.mrs
-    interval: 86400
-  geosite-netflix:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.mrs
-    path: ./providers/geosite/netflix.mrs
-    interval: 86400
-  geosite-openai:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.mrs
-    path: ./providers/geosite/openai.mrs
-    interval: 86400
-  geosite-playstation:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/playstation.mrs
-    path: ./providers/geosite/playstation.mrs
-    interval: 86400
-  geosite-telegram:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.mrs
-    path: ./providers/geosite/telegram.mrs
-    interval: 86400
-  geosite-twitter:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitter.mrs
-    path: ./providers/geosite/twitter.mrs
-    interval: 86400
-  geosite-youtube:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.mrs
-    path: ./providers/geosite/youtube.mrs
-    interval: 86400
-  geosite-category-scholar-!cn:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-scholar-!cn.mrs
-    path: ./providers/geosite/category-scholar-!cn.mrs
-    interval: 86400
-  geosite-geolocation-!cn:
-    type: http
-    format: mrs
-    behavior: domain
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.mrs
-    path: ./providers/geosite/geolocation-!cn.mrs
-    interval: 86400
-  geoip-private:
-    type: http
-    format: mrs
-    behavior: ipcidr
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/private.mrs
-    path: ./providers/geoip/private.mrs
-    interval: 86400
-  geoip-cloudflare:
-    type: http
-    format: mrs
-    behavior: ipcidr
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cloudflare.mrs
-    path: ./providers/geoip/cloudflare.mrs
-    interval: 86400
-  geoip-cloudfront:
-    type: http
-    format: mrs
-    behavior: ipcidr
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cloudfront.mrs
-    path: ./providers/geoip/cloudfront.mrs
-    interval: 86400
-  geoip-facebook:
-    type: http
-    format: mrs
-    behavior: ipcidr
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/facebook.mrs
-    path: ./providers/geoip/facebook.mrs
-    interval: 86400
-  geoip-fastly:
-    type: http
-    format: mrs
-    behavior: ipcidr
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/fastly.mrs
-    path: ./providers/geoip/fastly.mrs
-    interval: 86400
-  geoip-google:
-    type: http
-    format: mrs
-    behavior: ipcidr
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/google.mrs
-    path: ./providers/geoip/google.mrs
-    interval: 86400
-  geoip-netflix:
-    type: http
-    format: mrs
-    behavior: ipcidr
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/netflix.mrs
-    path: ./providers/geoip/netflix.mrs
-    interval: 86400
-  geoip-telegram:
-    type: http
-    format: mrs
-    behavior: ipcidr
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.mrs
-    path: ./providers/geoip/telegram.mrs
-    interval: 86400
-  geoip-tor:
-    type: http
-    format: mrs
-    behavior: ipcidr
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/tor.mrs
-    path: ./providers/geoip/tor.mrs
-    interval: 86400
-  geoip-twitter:
-    type: http
-    format: mrs
-    behavior: ipcidr
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/twitter.mrs
-    path: ./providers/geoip/twitter.mrs
-    interval: 86400
-  geoip-cn:
-    type: http
-    format: mrs
-    behavior: ipcidr
-    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs
-    path: ./providers/geoip/cn.mrs
-    interval: 86400
-
 rules:
   # private
   - RULE-SET,geoip-private,DIRECT,no-resolve
@@ -761,3 +425,157 @@ rules:
 
   # Final
   - MATCH,PROXY
+
+rule-anchor:
+  domain: &domain {type: http, interval: 86400, format: mrs, behavior: domain}
+  ipcidr: &ipcidr {type: http, interval: 86400, format: mrs, behavior: ipcidr}
+  domain_yaml: &domain_yaml {type: http, interval: 86400, behavior: domain}
+
+rule-providers:
+  amauryDIRECT:
+    <<: *domain_yaml
+    url: https://raw.githubusercontent.com/amaury-repo/rules/refs/heads/main/amauryDIRECT.yaml
+  amauryPROXY:
+    <<: *domain_yaml
+    url: https://raw.githubusercontent.com/amaury-repo/rules/refs/heads/main/amauryPROXY.yaml
+  geosite-private:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.mrs
+  geosite-category-ads-all:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.mrs
+  geosite-microsoft@cn:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft@cn.mrs
+  geosite-win-update:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/win-update.mrs
+  geosite-bing@cn:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bing@cn.mrs
+  geosite-msn@cn:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/msn@cn.mrs
+  geosite-azure@cn:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/azure@cn.mrs
+  geosite-aws@cn:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/aws@cn.mrs
+  geosite-apple@cn:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple@cn.mrs
+  geosite-apple-update:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-update.mrs
+  geosite-itunes@cn:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/itunes@cn.mrs
+  geosite-icloud@cn:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/icloud@cn.mrs
+  geosite-apple-music@cn:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-music@cn.mrs
+  geosite-apple-podcasts@cn:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-podcasts@cn.mrs
+  geosite-akamai@cn:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/akamai@cn.mrs
+  geosite-steam@cn:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam@cn.mrs
+  geosite-tesla@cn:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tesla@cn.mrs
+  geosite-category-games@cn:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games@cn.mrs
+  geosite-category-cdn-cn@cn:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-cdn-cn@cn.mrs
+  geosite-geolocation-cn@cn:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-cn@cn.mrs
+  geosite-category-ntp:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ntp.mrs
+  geosite-cn:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs
+  geosite-cloudflare:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cloudflare.mrs
+  geosite-disney:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.mrs
+  geosite-facebook:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/facebook.mrs
+  geosite-github:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs
+  geosite-google:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.mrs
+  geosite-netflix:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.mrs
+  geosite-openai:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.mrs
+  geosite-playstation:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/playstation.mrs
+  geosite-telegram:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.mrs
+  geosite-twitter:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitter.mrs
+  geosite-youtube:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.mrs
+  geosite-apple-tvplus:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-tvplus.mrs
+  geosite-category-scholar-!cn:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-scholar-!cn.mrs
+  geosite-geolocation-!cn:
+    <<: *domain
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.mrs
+  geoip-private:
+    <<: *ipcidr
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/private.mrs
+  geoip-cloudflare:
+    <<: *ipcidr
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cloudflare.mrs
+  geoip-cloudfront:
+    <<: *ipcidr
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cloudfront.mrs
+  geoip-facebook:
+    <<: *ipcidr
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/facebook.mrs
+  geoip-fastly:
+    <<: *ipcidr
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/fastly.mrs
+  geoip-google:
+    <<: *ipcidr
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/google.mrs
+  geoip-netflix:
+    <<: *ipcidr
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/netflix.mrs
+  geoip-telegram:
+    <<: *ipcidr
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.mrs
+  geoip-tor:
+    <<: *ipcidr
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/tor.mrs
+  geoip-twitter:
+    <<: *ipcidr
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/twitter.mrs
+  geoip-cn:
+    <<: *ipcidr
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs
